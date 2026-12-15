@@ -50,7 +50,7 @@ python src/export_dash.py
 
 These scripts use only the Python standard library. The snapshot's raw inputs (poms and configs from each repository) are in `data/raw.zip`; `sca.py` unpacks it automatically. `distro.properties` comes from `openmrs-distro-referenceapplication`.
 
-An interactive version of the report is in `reports/index.html` (drawn by the dashboard page) and `reports/priority_list.csv`.
+The full ranked list of repositories is in [`reports/priority_list.csv`](reports/priority_list.csv); every finding (repository, library, version, advisory, CVE, severity, fixed version) is in [`data/vulnerable_dependencies.csv`](data/vulnerable_dependencies.csv).
 
 ## Next steps
 
