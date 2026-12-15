@@ -1,0 +1,37 @@
+{
+ "rows": [
+  {
+   "repos_active": 329,
+   "repos_java": 236,
+   "repos_scorecard": 8,
+   "deps_declared": 2591,
+   "deps_resolved": 2184,
+   "coverage_pct": 84.3,
+   "unique_dep_versions": 1350,
+   "shipped_findings": 447,
+   "shipped_unique_vulns": 213,
+   "critical": 41,
+   "high": 214,
+   "moderate": 181,
+   "low": 11,
+   "shipped_with_fix": 402,
+   "fix_pct": 89.9,
+   "repos_with_crit_high": 54,
+   "distro_modules": 30,
+   "distro_with_crit_high": 8,
+   "direct_advisories": 4
+  }
+ ],
+ "meta": [
+  {
+   "label": "export_dash.py",
+   "value": "\"\"\"Export the analysis as small JSON tables ({rows, meta}) for the web report.\nUsage:  python src/export_dash.py   (after sca.py and analyze.py)\n\"\"\"\nimport json, os\n\nROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))\nOUT = os.path.join(ROOT, \"data\", \"dash\")\nos.makedirs(OUT, exist_ok=True)\ns = json.load(open(os.path.join(ROOT, \"data\", \"summary.json\")))\nCODE = open(os.path.abspath(__file__)).read()\nMETA = [{\"label\": \"export_dash.py\", \"value\": CODE, \"type\": \"code\", \"lang\": \"python\"},\n        {\"label\": \"Input\", \"value\": \"data/summary.json (from src/sca.py + src/analyze.py; OSV.dev, GitHub, OpenSSF Scorecard; snapshot 2026-12-15)\"}]\n\ndef save(name, rows):\n    json.dump({\"rows\": rows, \"meta\": META}, open(os.path.join(OUT, name + \".json\"), \"w\"), indent=1)\n\nsev = s[\"shipped_severity\"]\nsave(\"headline\", [dict(\n    repos_active=s[\"repos_active\"], repos_java=s[\"repos_java\"], repos_scorecard=s[\"repos_scorecard\"],\n    deps_declared=s[\"deps_declared\"], deps_resolved=s[\"deps_resolved\"], coverage_pct=s[\"coverage_pct\"],\n    unique_dep_versions=s[\"unique_dep_versions\"],\n    shipped_findings=s[\"shipped_findings\"], shipped_unique_vulns=s[\"shipped_unique_vulns\"],\n    critical=sev.get(\"CRITICAL\", 0), high=sev.get(\"HIGH\", 0), moderate=sev.get(\"MODERATE\", 0), low=sev.get(\"LOW\", 0),\n    shipped_with_fix=s[\"shipped_with_fix\"], fix_pct=round(100 * s[\"shipped_with_fix\"] / s[\"shipped_findings\"], 1),\n    repos_with_crit_high=s[\"repos_with_shipped_crit_high\"],\n    distro_modules=s[\"distro_modules_scanned\"], distro_with_crit_high=s[\"distro_with_crit_high\"],\n    direct_advisories=len(s[\"direct_advisories\"]))])\n\nsave(\"hygiene\", [\n    dict(practice=\"Has a SECURITY.md policy\", repos=s[\"security_md\"], of=s[\"repos_active\"], pct=round(100 * s[\"security_md\"] / s[\"repos_active\"], 1)),\n    dict(practice=\"Automated dependency updates (Dependabot / Renovate)\", repos=s[\"dependency_bot\"], of=s[\"repos_active\"], pct=round(100 * s[\"dependency_bot\"] / s[\"repos_active\"], 1)),\n    dict(practice=\"In OpenSSF public Scorecard dataset\", repos=s[\"repos_scorecard\"], of=s[\"repos_active\"], pct=round(100 * s[\"repos_scorecard\"] / s[\"repos_active\"], 1)),\n    dict(practice=\"No commit in over 2 years\", repos=s[\"stale_2y\"], of=s[\"repos_active\"], pct=round(100 * s[\"stale_2y\"] / s[\"repos_active\"], 1)),\n])\nsave(\"top_libs\", s[\"top_libs\"])\nkeep = [\"repo\", \"critical\", \"high\", \"moderate\", \"low\", \"packages_with_fix\", \"last_push\", \"security_md\", \"dependency_bot\", \"priority\"]\nsave(\"distro\", [{k: t[k] for k in keep} for t in s[\"distro\"]])\nsave(\"priority\", [{k: t[k] for k in keep + [\"in_reference_distro\"]} for t in s[\"top_repos\"]])\nsave(\"advisories\", [dict(id=a[\"id\"], cve=a[\"cve\"], published=a[\"published\"], summary=a[\"summary\"], packages=\", \".join(a[\"packages\"])) for a in s[\"direct_advisories\"]])\nprint(sorted(os.listdir(OUT)))\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "data/summary.json (from src/sca.py + src/analyze.py; OSV.dev, GitHub, OpenSSF Scorecard; snapshot 2026-12-15)"
+  }
+ ]
+}

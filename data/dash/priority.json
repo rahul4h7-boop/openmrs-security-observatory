@@ -1,0 +1,211 @@
+{
+ "rows": [
+  {
+   "repo": "openmrs-sdk",
+   "critical": 4,
+   "high": 13,
+   "moderate": 16,
+   "low": 2,
+   "packages_with_fix": 10,
+   "last_push": "2026-11-13",
+   "security_md": false,
+   "dependency_bot": false,
+   "priority": 139,
+   "in_reference_distro": false
+  },
+  {
+   "repo": "openmrs-contrib-packager-maven-plugin",
+   "critical": 2,
+   "high": 12,
+   "moderate": 9,
+   "low": 1,
+   "packages_with_fix": 5,
+   "last_push": "2025-02-21",
+   "security_md": false,
+   "dependency_bot": false,
+   "priority": 99,
+   "in_reference_distro": false
+  },
+  {
+   "repo": "openmrs-contrib-metadatarepository",
+   "critical": 5,
+   "high": 24,
+   "moderate": 10,
+   "low": 0,
+   "packages_with_fix": 4,
+   "last_push": "2022-02-01",
+   "security_md": false,
+   "dependency_bot": false,
+   "priority": 95.0,
+   "in_reference_distro": false
+  },
+  {
+   "repo": "openmrs-module-fhir2",
+   "critical": 3,
+   "high": 2,
+   "moderate": 1,
+   "low": 0,
+   "packages_with_fix": 4,
+   "last_push": "2026-12-15",
+   "security_md": true,
+   "dependency_bot": false,
+   "priority": 84,
+   "in_reference_distro": true
+  },
+  {
+   "repo": "openmrs-module-oauth2",
+   "critical": 4,
+   "high": 18,
+   "moderate": 12,
+   "low": 0,
+   "packages_with_fix": 6,
+   "last_push": "2022-12-16",
+   "security_md": false,
+   "dependency_bot": false,
+   "priority": 77.0,
+   "in_reference_distro": false
+  },
+  {
+   "repo": "openmrs-module-chartsearch",
+   "critical": 1,
+   "high": 8,
+   "moderate": 4,
+   "low": 0,
+   "packages_with_fix": 1,
+   "last_push": "2026-12-04",
+   "security_md": false,
+   "dependency_bot": false,
+   "priority": 58,
+   "in_reference_distro": false
+  },
+  {
+   "repo": "openmrs-contrib-uitestframework",
+   "critical": 3,
+   "high": 13,
+   "moderate": 10,
+   "low": 0,
+   "packages_with_fix": 6,
+   "last_push": "2024-10-03",
+   "security_md": false,
+   "dependency_bot": false,
+   "priority": 57.5,
+   "in_reference_distro": false
+  },
+  {
+   "repo": "openmrs-module-reporting",
+   "critical": 1,
+   "high": 2,
+   "moderate": 3,
+   "low": 0,
+   "packages_with_fix": 4,
+   "last_push": "2026-12-04",
+   "security_md": true,
+   "dependency_bot": false,
+   "priority": 52,
+   "in_reference_distro": true
+  },
+  {
+   "repo": "openmrs-contrib-performance-test",
+   "critical": 0,
+   "high": 6,
+   "moderate": 8,
+   "low": 0,
+   "packages_with_fix": 2,
+   "last_push": "2026-12-12",
+   "security_md": false,
+   "dependency_bot": true,
+   "priority": 46,
+   "in_reference_distro": false
+  },
+  {
+   "repo": "openmrs-contrib-dwr",
+   "critical": 1,
+   "high": 6,
+   "moderate": 2,
+   "low": 0,
+   "packages_with_fix": 1,
+   "last_push": "2026-10-06",
+   "security_md": false,
+   "dependency_bot": false,
+   "priority": 44,
+   "in_reference_distro": false
+  },
+  {
+   "repo": "openmrs-contrib-dependency-maven-plugin",
+   "critical": 1,
+   "high": 11,
+   "moderate": 7,
+   "low": 0,
+   "packages_with_fix": 3,
+   "last_push": "2023-09-26",
+   "security_md": false,
+   "dependency_bot": false,
+   "priority": 39.5,
+   "in_reference_distro": false
+  },
+  {
+   "repo": "openmrs-contrib-pgpverify-maven-plugin",
+   "critical": 2,
+   "high": 3,
+   "moderate": 1,
+   "low": 0,
+   "packages_with_fix": 2,
+   "last_push": "2026-07-24",
+   "security_md": false,
+   "dependency_bot": false,
+   "priority": 37,
+   "in_reference_distro": false
+  },
+  {
+   "repo": "hfe-o3-form-schema-converter",
+   "critical": 0,
+   "high": 11,
+   "moderate": 9,
+   "low": 0,
+   "packages_with_fix": 3,
+   "last_push": "2024-08-16",
+   "security_md": false,
+   "dependency_bot": false,
+   "priority": 36.5,
+   "in_reference_distro": false
+  },
+  {
+   "repo": "openmrs-module-dataimporttool",
+   "critical": 0,
+   "high": 4,
+   "moderate": 7,
+   "low": 2,
+   "packages_with_fix": 3,
+   "last_push": "2026-12-04",
+   "security_md": false,
+   "dependency_bot": false,
+   "priority": 36,
+   "in_reference_distro": false
+  },
+  {
+   "repo": "openmrs-module-facilityregistry",
+   "critical": 0,
+   "high": 10,
+   "moderate": 7,
+   "low": 0,
+   "packages_with_fix": 2,
+   "last_push": "2022-10-12",
+   "security_md": false,
+   "dependency_bot": false,
+   "priority": 32.0,
+   "in_reference_distro": false
+  }
+ ],
+ "meta": [
+  {
+   "label": "export_dash.py",
+   "value": "\"\"\"Export the analysis as small JSON tables ({rows, meta}) for the web report.\nUsage:  python src/export_dash.py   (after sca.py and analyze.py)\n\"\"\"\nimport json, os\n\nROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))\nOUT = os.path.join(ROOT, \"data\", \"dash\")\nos.makedirs(OUT, exist_ok=True)\ns = json.load(open(os.path.join(ROOT, \"data\", \"summary.json\")))\nCODE = open(os.path.abspath(__file__)).read()\nMETA = [{\"label\": \"export_dash.py\", \"value\": CODE, \"type\": \"code\", \"lang\": \"python\"},\n        {\"label\": \"Input\", \"value\": \"data/summary.json (from src/sca.py + src/analyze.py; OSV.dev, GitHub, OpenSSF Scorecard; snapshot 2026-12-15)\"}]\n\ndef save(name, rows):\n    json.dump({\"rows\": rows, \"meta\": META}, open(os.path.join(OUT, name + \".json\"), \"w\"), indent=1)\n\nsev = s[\"shipped_severity\"]\nsave(\"headline\", [dict(\n    repos_active=s[\"repos_active\"], repos_java=s[\"repos_java\"], repos_scorecard=s[\"repos_scorecard\"],\n    deps_declared=s[\"deps_declared\"], deps_resolved=s[\"deps_resolved\"], coverage_pct=s[\"coverage_pct\"],\n    unique_dep_versions=s[\"unique_dep_versions\"],\n    shipped_findings=s[\"shipped_findings\"], shipped_unique_vulns=s[\"shipped_unique_vulns\"],\n    critical=sev.get(\"CRITICAL\", 0), high=sev.get(\"HIGH\", 0), moderate=sev.get(\"MODERATE\", 0), low=sev.get(\"LOW\", 0),\n    shipped_with_fix=s[\"shipped_with_fix\"], fix_pct=round(100 * s[\"shipped_with_fix\"] / s[\"shipped_findings\"], 1),\n    repos_with_crit_high=s[\"repos_with_shipped_crit_high\"],\n    distro_modules=s[\"distro_modules_scanned\"], distro_with_crit_high=s[\"distro_with_crit_high\"],\n    direct_advisories=len(s[\"direct_advisories\"]))])\n\nsave(\"hygiene\", [\n    dict(practice=\"Has a SECURITY.md policy\", repos=s[\"security_md\"], of=s[\"repos_active\"], pct=round(100 * s[\"security_md\"] / s[\"repos_active\"], 1)),\n    dict(practice=\"Automated dependency updates (Dependabot / Renovate)\", repos=s[\"dependency_bot\"], of=s[\"repos_active\"], pct=round(100 * s[\"dependency_bot\"] / s[\"repos_active\"], 1)),\n    dict(practice=\"In OpenSSF public Scorecard dataset\", repos=s[\"repos_scorecard\"], of=s[\"repos_active\"], pct=round(100 * s[\"repos_scorecard\"] / s[\"repos_active\"], 1)),\n    dict(practice=\"No commit in over 2 years\", repos=s[\"stale_2y\"], of=s[\"repos_active\"], pct=round(100 * s[\"stale_2y\"] / s[\"repos_active\"], 1)),\n])\nsave(\"top_libs\", s[\"top_libs\"])\nkeep = [\"repo\", \"critical\", \"high\", \"moderate\", \"low\", \"packages_with_fix\", \"last_push\", \"security_md\", \"dependency_bot\", \"priority\"]\nsave(\"distro\", [{k: t[k] for k in keep} for t in s[\"distro\"]])\nsave(\"priority\", [{k: t[k] for k in keep + [\"in_reference_distro\"]} for t in s[\"top_repos\"]])\nsave(\"advisories\", [dict(id=a[\"id\"], cve=a[\"cve\"], published=a[\"published\"], summary=a[\"summary\"], packages=\", \".join(a[\"packages\"])) for a in s[\"direct_advisories\"]])\nprint(sorted(os.listdir(OUT)))\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "data/summary.json (from src/sca.py + src/analyze.py; OSV.dev, GitHub, OpenSSF Scorecard; snapshot 2026-12-15)"
+  }
+ ]
+}
