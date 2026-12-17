@@ -1,0 +1,119 @@
+{
+ "n_findings": 447,
+ "fixable": 402,
+ "age_days_median_by_sev": {
+  "CRITICAL": 1670.0,
+  "HIGH": 1002.0,
+  "MODERATE": 693
+ },
+ "age_median_all": 997.5,
+ "pct_fixable_older_1y": 60.9,
+ "pct_fixable_older_3y": 48.8,
+ "with_epss": 446,
+ "kev_findings": 2,
+ "kev_list": [
+  [
+   "com.thoughtworks.xstream:xstream",
+   "CVE-2021-39144",
+   "HIGH"
+  ],
+  [
+   "org.apache.solr:solr-core",
+   "CVE-2019-0193",
+   "HIGH"
+  ]
+ ],
+ "kev_repos": [
+  "openmrs-contrib-metadatarepository",
+  "openmrs-module-chartsearch"
+ ],
+ "crit_high_n": 255,
+ "crit_high_epss_lt_1pct": 32.9,
+ "mod_low_n": 191,
+ "mod_low_epss_ge_10pct": 9,
+ "epss_ge_10pct_total": 57,
+ "epss_ge_10pct_crit_high": 48,
+ "epss_median_by_sev": {
+  "CRITICAL": 0.0654,
+  "HIGH": 0.0136,
+  "MODERATE": 0.007
+ },
+ "n_repos_ranked": 61,
+ "kendall_tau": 0.679,
+ "top10_overlap": 6,
+ "top10_sev": [
+  "openmrs-contrib-metadatarepository",
+  "openmrs-module-oauth2",
+  "openmrs-sdk",
+  "openmrs-contrib-uitestframework",
+  "openmrs-contrib-packager-maven-plugin",
+  "openmrs-contrib-dependency-maven-plugin",
+  "hfe-o3-form-schema-converter",
+  "openmrs-module-facilityregistry",
+  "openmrs-module-chartsearch",
+  "openmrs-module-htmlformentryrest"
+ ],
+ "top10_ctx": [
+  "openmrs-sdk",
+  "openmrs-contrib-metadatarepository",
+  "openmrs-module-attachments",
+  "openmrs-contrib-uitestframework",
+  "openmrs-module-chartsearch",
+  "openmrs-contrib-packager-maven-plugin",
+  "openmrs-module-oauth2",
+  "openmrs-module-reporting",
+  "openmrs-module-conceptmanagementapps",
+  "openmrs-module-fhir2"
+ ],
+ "new_in_ctx_top10": [
+  "openmrs-module-attachments",
+  "openmrs-module-reporting",
+  "openmrs-module-conceptmanagementapps",
+  "openmrs-module-fhir2"
+ ],
+ "hot_findings": 57,
+ "hot_repos": 20,
+ "hot_upgrade_curve": [
+  [
+   "log4j:log4j",
+   10,
+   17.5
+  ],
+  [
+   "commons-fileupload:commons-fileupload",
+   10,
+   35.1
+  ],
+  [
+   "org.codehaus.jackson:jackson-mapper-asl",
+   5,
+   43.9
+  ],
+  [
+   "com.thoughtworks.xstream:xstream",
+   4,
+   50.9
+  ],
+  [
+   "commons-io:commons-io",
+   3,
+   56.1
+  ],
+  [
+   "org.apache.solr:solr-core",
+   3,
+   61.4
+  ],
+  [
+   "struts:struts",
+   3,
+   66.7
+  ],
+  [
+   "org.springframework.security:spring-security-core",
+   2,
+   70.2
+  ]
+ ],
+ "hot_libs_total": 21
+}
