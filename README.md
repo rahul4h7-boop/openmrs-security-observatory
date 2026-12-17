@@ -52,6 +52,27 @@ These scripts use only the Python standard library. The snapshot's raw inputs (p
 
 The full ranked list of repositories is in [`reports/priority_list.csv`](reports/priority_list.csv); every finding (repository, library, version, advisory, CVE, severity, fixed version) is in [`data/vulnerable_dependencies.csv`](data/vulnerable_dependencies.csv).
 
+## Extension: severity vs. exploit evidence and time-to-fix
+
+`src/exposure.py` adds two outside sources to the bundled findings: [FIRST EPSS](https://www.first.org/epss/) exploit-probability scores and the [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) catalog (version 2026.12.17). It also adds deployment context.
+
+| | |
+|---|---|
+| Median age of the advisory behind a fixable finding | 998 days (Critical 1,670, High 1,002) |
+| Fixable findings older than 1 year / 3 years | 60.9% / 48.8% |
+| Critical/High findings with EPSS < 1% | 32.9% (84 of 255) |
+| Moderate/Low findings with EPSS ≥ 10% | 9 |
+| Findings in CISA KEV | 2 (XStream CVE-2021-39144, Solr CVE-2019-0193), both labelled High |
+| Severity-only vs. context-aware repo ranking | Kendall tau 0.68, top-10 overlap 6 of 10 |
+| Library upgrades needed to clear 70% of exploit-evidenced findings | 8 |
+
+The advisory publication date stands in for when a fix became available. The context weights are a starting point and have not been validated.
+
+```bash
+python src/fetch_epss.py   # EPSS scores -> data/ext/epss.json (KEV feed saved in data/ext/kev.json)
+python src/exposure.py     # -> reports/exposure.json
+```
+
 ## Next steps
 
 - Run the scan weekly as a GitHub Action. Have it open one issue per module with the exact upgrade (library, current version, fixed version).
